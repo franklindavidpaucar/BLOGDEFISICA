@@ -1,0 +1,262 @@
+/* Blog Specific Styles */
+
+/* Hero Section */
+.blog-hero {
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.blog-hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  letter-spacing: -0.02em;
+}
+
+.blog-hero p {
+  font-size: 1.125rem;
+  color: var(--muted);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Blog Feed Grid */
+.blog-feed {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 2rem 0 4rem;
+}
+
+/* Glassmorphism Post Card */
+.post-card {
+  display: flex;
+  background: var(--surface);
+  border: 1px solid var(--stroke);
+  border-radius: var(--radius);
+  overflow: hidden;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  opacity: 0; /* for staggered animation */
+}
+
+.post-card:hover {
+  transform: translateY(-4px);
+  background: var(--surface-hover);
+  border-color: rgba(59, 130, 246, 0.3);
+  box-shadow: var(--shadow-glow);
+}
+
+.post-card-img-wrap {
+  width: 300px;
+  flex-shrink: 0;
+  background: #fff; /* keep white background for physics diagrams */
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-right: 1px solid var(--stroke);
+}
+
+.post-card-img-wrap img {
+  max-height: 180px;
+  object-fit: contain;
+}
+
+.post-card-content {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.post-meta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+.post-tags {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.tag {
+  background: rgba(59, 130, 246, 0.1);
+  color: var(--accent-strong);
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-weight: 500;
+  font-size: 0.75rem;
+  border: 1px solid rgba(59, 130, 246, 0.2);
+}
+
+.post-card h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.post-card p {
+  color: var(--muted);
+  margin-bottom: 1.5rem;
+  flex-grow: 1;
+}
+
+.read-more {
+  align-self: flex-start;
+  color: var(--accent);
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding-bottom: 0.2rem;
+  position: relative;
+}
+
+.read-more::after {
+  content: "→";
+  transition: transform 0.2s ease;
+}
+
+.read-more:hover::after {
+  transform: translateX(4px);
+}
+
+/* Post View Specifics */
+.post-header {
+  padding: 4rem 0 2rem;
+  text-align: center;
+}
+
+.post-header h1 {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+.post-cover {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto 3rem;
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 2rem;
+  box-shadow: var(--shadow-glow);
+}
+
+.post-body {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #d4d4d8;
+}
+
+.post-body h2 {
+  color: var(--ink);
+  font-size: 1.75rem;
+  margin: 2.5rem 0 1rem;
+}
+
+.post-body p {
+  margin-bottom: 1.5rem;
+}
+
+/* Comments Section Mockup */
+.comments-section {
+  max-width: 700px;
+  margin: 4rem auto;
+  padding-top: 2rem;
+  border-top: 1px solid var(--stroke);
+}
+
+.comments-section h3 {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.comment-input {
+  background: var(--surface);
+  border: 1px solid var(--stroke);
+  border-radius: var(--radius-sm);
+  padding: 1rem;
+  margin-bottom: 2rem;
+}
+
+.comment-input textarea {
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: var(--ink);
+  font-family: inherit;
+  resize: vertical;
+  min-height: 80px;
+  outline: none;
+}
+
+.btn {
+  background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.5rem;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.comment {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.comment-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--surface-hover);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.comment-content {
+  background: var(--surface);
+  padding: 1rem;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) var(--radius-sm);
+  flex-grow: 1;
+}
+
+.comment-author {
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.comment-text {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .post-card {
+    flex-direction: column;
+  }
+  .post-card-img-wrap {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid var(--stroke);
+  }
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Circuito RLC">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f5ee"/>
+      <stop offset="1" stop-color="#f0f4fa"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="36" fill="url(#bg)"/>
+  <path d="M120 260h110m50 0h60m50 0h80m50 0h80m50 0h110" stroke="#17242a" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <path d="M230 260v-70h60v140h60v-140h60v140" stroke="#2a9d8f" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="500" y="200" width="92" height="120" rx="12" fill="#f9c74f" stroke="#17242a" stroke-width="6"/>
+  <path d="M550 200v-48M550 320v48" stroke="#17242a" stroke-width="10" stroke-linecap="round"/>
+  <path d="M140 205c30-34 60-34 90 0s60 34 90 0" fill="none" stroke="#f26b5b" stroke-width="8" stroke-linecap="round"/>
+  <path d="M140 315c30 34 60 34 90 0s60-34 90 0" fill="none" stroke="#f26b5b" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="650" cy="260" r="28" fill="#0b6e65"/>
+  <path d="M650 238v44M628 260h44" stroke="#f7f3ec" stroke-width="8" stroke-linecap="round"/>
+  <text x="60" y="80" font-family="Space Grotesk, sans-serif" font-size="36" font-weight="700" fill="#17242a">RLC y resonancia</text>
+  <text x="60" y="118" font-family="Space Grotesk, sans-serif" font-size="22" fill="#4f5e66">R, L, C y respuesta en frecuencia</text>
+</svg>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Blog de Física II</title>
+  <link>https://tudominio.com/</link>
+  <description>Un recorrido dinámico por los módulos de Física II. Magnetismo, inducción y ondas EM.</description>
+  <language>es</language>
+  <lastBuildDate>Sun, 05 Jul 2026 00:00:00 -0500</lastBuildDate>
+  <atom:link href="https://tudominio.com/feed.xml" rel="self" type="application/rss+xml" />
+
+  <item>
+    <title>Reflexión final del semestre: Lo que aprendimos de la luz y el magnetismo</title>
+    <link>https://tudominio.com/post.html?id=12</link>
+    <description>Un repaso por los conceptos más importantes del semestre, desde las fuerzas elementales hasta la comprensión de que la luz es puramente electromagnética.</description>
+    <pubDate>Sun, 05 Jul 2026 00:00:00 -0500</pubDate>
+    <guid>https://tudominio.com/post.html?id=12</guid>
+  </item>
+
+  <item>
+    <title>La luz es una onda electromagnética: El legado de Maxwell</title>
+    <link>https://tudominio.com/post.html?id=11</link>
+    <description>Cómo la simple adición de la corriente de desplazamiento resolvió el mayor rompecabezas de la física del siglo XIX.</description>
+    <pubDate>Wed, 01 Jul 2026 00:00:00 -0500</pubDate>
+    <guid>https://tudominio.com/post.html?id=11</guid>
+  </item>
+  
+  <item>
+    <title>Módulo 5: Ecuaciones de Maxwell y Ondas Electromagnéticas (OEM)</title>
+    <link>https://tudominio.com/post.html?id=10</link>
+    <description>La unificación electromagnética, las ecuaciones de Maxwell, el experimento de Hertz, y el transporte de energía con el Vector de Poynting.</description>
+    <pubDate>Mon, 15 Jun 2026 00:00:00 -0500</pubDate>
+    <guid>https://tudominio.com/post.html?id=10</guid>
+  </item>
+</channel>
+</rss>

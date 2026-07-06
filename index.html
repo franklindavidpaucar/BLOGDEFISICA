@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blog de Física II | Magnetismo y OEM</title>
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="stylesheet" href="styles/blog.css" />
+  <script defer src="data/posts.js"></script>
+  <script defer src="scripts/blog.js"></script>
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <!-- <link rel="alternate" type="application/rss+xml" title="Blog de Física II RSS Feed" href="/feed.xml" /> -->
+</head>
+
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark">FII</span>
+        <div>
+          <p class="brand-title">Física II</p>
+          <p class="brand-subtitle">Magnetismo, inducción y ondas EM</p>
+        </div>
+      </div>
+      <nav id="site-nav" class="site-nav">
+        <a href="index.html" class="active">Blog Feed</a>
+        <a href="feed.xml" target="_blank">RSS <span style="font-size: 0.8em; opacity: 0.7;">(Sindicación)</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="blog-hero animate-fade-up">
+      <div class="container">
+        <h1>Explorando el Fascinante Mundo de la Física II</h1>
+        <p>Un recorrido dinámico por los módulos de Física II. Desde las fuerzas magnéticas más fundamentales hasta las ondas que conforman la luz y las telecomunicaciones.</p>
+        
+        <div class="search-filter-bar" style="margin-top: 2rem; display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <input type="text" id="searchInput" placeholder="Buscar artículos..." style="padding: 0.8rem 1.5rem; border-radius: 999px; border: 1px solid var(--stroke); background: var(--surface); color: var(--ink); width: 100%; max-width: 400px; outline: none;">
+          <select id="tagFilter" style="padding: 0.8rem 1.5rem; border-radius: 999px; border: 1px solid var(--stroke); background: var(--surface); color: var(--ink); outline: none;">
+            <option value="all">Todas las categorías</option>
+            <option value="Magnetismo">Magnetismo</option>
+            <option value="Inducción">Inducción</option>
+            <option value="Inductancia">Inductancia</option>
+            <option value="Circuitos CA">Circuitos CA</option>
+            <option value="Maxwell">Maxwell</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <section class="blog-feed container" id="post-container">
+      <!-- Los posts se renderizarán aquí mediante JavaScript -->
+      <div style="text-align: center; color: var(--muted); padding: 3rem;">
+        Cargando publicaciones...
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Clase de Física II. Construido con un enfoque dinámico y moderno.</p>
+    </div>
+  </footer>
+</body>
+</html>

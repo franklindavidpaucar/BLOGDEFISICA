@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Artículo | Blog de Física II</title>
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="stylesheet" href="styles/blog.css" />
+  <script defer src="data/posts.js"></script>
+  <script defer src="scripts/post.js"></script>
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="index.html" style="display: flex; align-items: center; gap: 1rem;">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Física II</p>
+            <p class="brand-subtitle">Volver al inicio</p>
+          </div>
+        </a>
+      </div>
+      <nav id="site-nav" class="site-nav">
+        <a href="index.html">Blog Feed</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="post-content" class="animate-fade-up">
+    <!-- El post se renderizará aquí dinámicamente -->
+    <div style="text-align: center; padding: 5rem; color: var(--muted);">Cargando el artículo...</div>
+  </main>
+
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Clase de Física II.</p>
+    </div>
+  </footer>
+</body>
+</html>

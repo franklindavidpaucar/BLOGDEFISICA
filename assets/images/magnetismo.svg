@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Campo y fuerza magnetica">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f4eb"/>
+      <stop offset="1" stop-color="#ecf7f5"/>
+    </linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2a9d8f"/>
+      <stop offset="1" stop-color="#0b6e65"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="36" fill="url(#bg)"/>
+  <circle cx="400" cy="260" r="120" fill="none" stroke="#dceeea" stroke-width="28"/>
+  <circle cx="400" cy="260" r="80" fill="none" stroke="#f9c74f" stroke-width="10" stroke-dasharray="14 10"/>
+  <path d="M130 260h540" stroke="url(#field)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M195 205c65-55 145-55 205 0s145 55 205 0" fill="none" stroke="#f26b5b" stroke-width="10" stroke-linecap="round"/>
+  <path d="M195 315c65 55 145 55 205 0s145-55 205 0" fill="none" stroke="#f26b5b" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="400" cy="260" r="22" fill="#0b6e65"/>
+  <path d="M400 172v-60M400 348v60" stroke="#0b6e65" stroke-width="8" stroke-linecap="round"/>
+  <path d="M362 250l-42-32M438 250l42-32M362 270l-42 32M438 270l42 32" stroke="#0b6e65" stroke-width="7" stroke-linecap="round"/>
+  <text x="60" y="80" font-family="Space Grotesk, sans-serif" font-size="36" font-weight="700" fill="#17242a">Campo magnético</text>
+  <text x="58" y="118" font-family="Space Grotesk, sans-serif" font-size="22" fill="#4f5e66">Fuerza de Lorentz y trayectorias</text>
+  <text x="610" y="80" font-family="Space Grotesk, sans-serif" font-size="36" font-weight="700" fill="#17242a">B</text>
+</svg>
